@@ -53,4 +53,23 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
+    // 1. Navigation Compose (Pindah layar antar Screen)
+    implementation("androidx.navigation:navigation-compose:2.8.5")
+
+// 2. ViewModel & Lifecycle Compose (Arsitektur MVVM)
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
+    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
+
+// 3. Retrofit & OkHttp (Komunikasi ke RESTful API & Interceptor JWT)
+    implementation("com.squareup.retrofit2:retrofit:2.11.0")
+    implementation("com.squareup.retrofit2:converter-gson:2.11.0")
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
+
+// 4. DataStore Preferences (Menyimpan Token JWT Login secara aman)
+    implementation("androidx.datastore:datastore-preferences:1.1.1")
+
+// 5. Material Icons Extended & Coil (Ikon UI & Load Gambar URL Katalog)
+    implementation("androidx.compose.material:material-icons-extended:1.7.6")
+    implementation("io.coil-kt:coil-compose:2.7.0")
 }
